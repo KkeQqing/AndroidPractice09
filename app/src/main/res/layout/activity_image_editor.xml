@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#333333">
+
+    <!-- 自定义编辑视图 -->
+    <com.example.androidpractice09.Task11_1_EditView
+        android:id="@+id/editView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#222222" />
+
+    <!-- 第一行按钮：选图、旋转、裁剪 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnPick"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="选图"
+            android:textSize="12sp"
+            android:background="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnRotate"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="旋转"
+            android:textSize="12sp"
+            android:background="#2196F3"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnCrop"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="裁剪"
+            android:textSize="12sp"
+            android:background="#FF9800"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp" />
+    </LinearLayout>
+
+    <!-- 第二行按钮：滤镜 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:paddingTop="0dp">
+
+        <Button
+            android:id="@+id/btnGray"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="黑白"
+            android:textSize="12sp"
+            android:background="#607D8B"
+            android:textColor="#FFFFFF"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnSepia"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="复古"
+            android:textSize="12sp"
+            android:background="#795548"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnSharpen"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="锐化"
+            android:textSize="12sp"
+            android:background="#9C27B0"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnBlur"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="模糊"
+            android:textSize="12sp"
+            android:background="#E91E63"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp" />
+    </LinearLayout>
+
+    <!-- 第三行按钮：撤销、重做、保存 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:paddingTop="0dp"
+        android:paddingBottom="16dp">
+
+        <Button
+            android:id="@+id/btnUndo"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="撤销"
+            android:textSize="12sp"
+            android:background="#009688"
+            android:textColor="#FFFFFF"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnRedo"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="重做"
+            android:textSize="12sp"
+            android:background="#009688"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp"
+            android:layout_marginRight="4dp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="保存"
+            android:textSize="12sp"
+            android:background="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:layout_marginLeft="4dp" />
+    </LinearLayout>
+</LinearLayout>
